@@ -133,3 +133,23 @@ dialog[open] #dialog-details li:nth-child(4){animation-delay:.43s}
   .work .project,.project .tags span,#dialog-details li{opacity:1!important;transform:none!important;animation:none!important}
   .project-scan,.dialog-scan,.map-radar .sonar,.vision .orbit,.vision .core{animation:none!important}
 }
+
+/* Top Bar Navigation & Icon Links (Portfolio, GitHub, LinkedIn, LeetCode, Resume) */
+header nav{display:flex;align-items:center;gap:18px;font-size:13px;letter-spacing:.6px}
+header nav a{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border:1px solid transparent;transition:color .2s,border-color .2s,background .2s,transform .2s;white-space:nowrap}
+header nav a:hover{color:var(--yellow);border-color:#e6ed3844;background:#e6ed3810;transform:translateY(-2px)}
+.nav-ico{width:15px;height:15px;flex-shrink:0;color:var(--yellow);transition:transform .2s}
+header nav a:hover .nav-ico{transform:scale(1.12)}
+.nav-divider{width:1px;height:18px;background:#ffffff24;margin:0 2px}
+.nav-resume{border-color:#e6ed3848!important;background:#e6ed3812}
+@media(max-width:1180px) and (min-width:701px){
+  header nav{gap:8px;font-size:12px}
+  header nav a{padding:6px 8px}
+  .nav-ext span{display:none}
+  .nav-resume span{display:inline}
+}
+@media(max-width:700px){
+  header nav{display:none}
+  header nav.open{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+  .nav-divider{width:100%;height:1px;margin:4px 0}
+}
